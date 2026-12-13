@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="fr" class="is-gated">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Camino — Bar à tapas mexicain</title>
+<meta name="description" content="El Camino, bar à tapas mexicain à Townsend, Tennessee : tacos, burgers, tequila et nuits qui s'étirent."><link rel="icon" href="assets/logo.jpg">
+<script src="menu.js"></script>
+<script src="/site-data.js"></script>
+<meta name="theme-color" content="#0b0612">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="El Camino">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="El Camino">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="El Camino — Bar à tapas mexicain · Townsend, Tennessee">
+<meta property="og:description" content="Tacos, burgers, tequila et nuits qui s’étirent. Découvrez la carte, réservez une table et commandez en ligne.">
+<meta property="og:url" content="__ORIGIN__/">
+<meta property="og:image" content="__ORIGIN__/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.player,.gate{display:none!important}html.is-gated{overflow:auto!important}.hero-in,.reveal{opacity:1!important;transform:none!important}.hero__sun-disc{transform:none!important}.sw .sc,.sw .swi{transform:none!important}.w{--o:1}</style></noscript>
+</head>
+<body>
+
+<!-- ============ SPRITE : dégradés, silhouettes, illustrations ============ -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gTort" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffdc92"/><stop offset="1" stop-color="#eba23a"/></linearGradient>
+    <linearGradient id="gTortD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98e2b"/><stop offset="1" stop-color="#a8651a"/></linearGradient>
+    <linearGradient id="gStone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6c6c73"/><stop offset="1" stop-color="#232328"/></linearGradient>
+    <linearGradient id="gGuac" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9e57f"/><stop offset="1" stop-color="#6fa83a"/></linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".62"/><stop offset="1" stop-color="#fff" stop-opacity=".14"/></linearGradient>
+    <linearGradient id="gMezc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6a8"/><stop offset="1" stop-color="#f0a53a"/></linearGradient>
+    <linearGradient id="gAgave" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#031321"/><stop offset=".6" stop-color="#0a3252"/><stop offset="1" stop-color="#14688f"/></linearGradient>
+    <linearGradient id="gRidgeFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a1d3c"/><stop offset="1" stop-color="#2a0b22"/></linearGradient>
+    <radialGradient id="gHalo"><stop offset="0" stop-color="#ffdc94" stop-opacity=".95"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+
+    <!-- silhouettes -->
+    <path id="leaf" d="M0,0 C-17,-52 -12,-132 0,-212 C12,-132 17,-52 0,0Z"/>
+    <g id="rosette" fill="currentColor">
+      <use href="#leaf" transform="rotate(-84) scale(.55)"/><use href="#leaf" transform="rotate(84) scale(.55)"/>
+      <use href="#leaf" transform="rotate(-70) scale(.7)"/><use href="#leaf" transform="rotate(70) scale(.7)"/>
+      <use href="#leaf" transform="rotate(-54) scale(.85)"/><use href="#leaf" transform="rotate(54) scale(.85)"/>
+      <use href="#leaf" transform="rotate(-38) scale(.95)"/><use href="#leaf" transform="rotate(38) scale(.95)"/>
+      <use href="#leaf" transform="rotate(-22) scale(1.05)"/><use href="#leaf" transform="rotate(22) scale(1.05)"/>
+      <use href="#leaf" transform="rotate(-8) scale(1.12)"/><use href="#leaf" transform="rotate(8) scale(1.12)"/>
+      <use href="#leaf" transform="scale(1.18)"/>
+    </g>
+    <g id="saguaro" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0,0 V-200"/><path d="M0,-70 H-42 V-128"/><path d="M0,-102 H40 V-162"/>
+    </g>
+    <g id="nopal" fill="currentColor">
+      <ellipse cx="0" cy="-34" rx="26" ry="36"/>
+      <ellipse cx="-34" cy="-86" rx="22" ry="30" transform="rotate(-28 -34 -86)"/>
+      <ellipse cx="34" cy="-92" rx="22" ry="30" transform="rotate(24 34 -92)"/>
+      <ellipse cx="0" cy="-122" rx="19" ry="27"/>
+    </g>
+
+    <!-- icônes -->
+    <symbol id="ico-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
+    <symbol id="ico-chili" viewBox="0 0 24 24"><path d="M15.2 6.2c3-1.8 5.6.6 4.4 3.4C17.200 15.200 11 20.600 3 21.600c3-3 5-6.200 6-9 1-2.600 3.400-4.600 6.200-6.400z" fill="currentColor"/><path d="M15.6 6c.4-1.800 1.600-3 3.200-3.600" stroke="#52b04a" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
+    <symbol id="ico-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.2" fill="currentColor"/><path d="M3.800 21c0-4.600 3.700-7.200 8.200-7.200s8.200 2.600 8.200 7.200z" fill="currentColor"/></symbol>
+    <symbol id="ico-bag" viewBox="0 0 24 24"><path d="M5 8.500h14l-1 11.500H6z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M9 8.500V7a3 3 0 0 1 6 0v1.500" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></symbol>
+    <symbol id="ico-star" viewBox="0 0 24 24"><path d="M12 2l2.900 6.100 6.600.9-4.800 4.600 1.200 6.600L12 17l-5.900 3.200 1.200-6.600L2.500 9l6.600-.9z" fill="currentColor"/></symbol>
+    <symbol id="ico-pin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 22s7-6.300 7-12a7 7 0 0 0-14 0c0 5.700 7 12 7 12zm0-9a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" fill="currentColor"/></symbol>
+    <symbol id="ico-steam" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.500" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="15.600" cy="9.400" r="3.300" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="8.300" cy="15.700" r="2.300" fill="currentColor"/><path d="M9.800 14.400l3.600-2.800" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></symbol>
+    <symbol id="ico-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M20.317 4.370a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.250a18.270 18.270 0 0 0-5.487 0 12.640 12.640 0 0 0-.617-1.250.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.370a.070.070 0 0 0-.032.027C.533 9.046-.32 13.580.099 18.057a.082.082 0 0 0 .031.057 19.900 19.900 0 0 0 5.993 3.030.078.078 0 0 0 .084-.028c.462-.630.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.200 10.200 0 0 0 .372-.292.074.074 0 0 1 .077-.010c3.928 1.793 8.180 1.793 12.062 0a.074.074 0 0 1 .078.010c.120.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.360.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.840 19.840 0 0 0 6.002-3.030.077.077 0 0 0 .032-.054c.500-5.177-.838-9.674-3.549-13.660a.061.061 0 0 0-.031-.030zM8.020 15.330c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.210 0 2.176 1.095 2.157 2.419 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.210 0 2.176 1.095 2.157 2.419 0 1.334-.946 2.419-2.157 2.419z"/></symbol>
+
+    <!-- ===== illustrations de plats ===== -->
+    <symbol id="art-taco" viewBox="0 0 240 240">
+      <ellipse cx="120" cy="218" rx="88" ry="10" fill="#000" opacity=".28"/>
+      <path d="M22,112 A98,98 0 0 0 218,112 Z" fill="url(#gTortD)"/>
+      <path d="M34,116 q6,-24 20,-10 q8,-26 22,-6 q8,-28 24,-4 q10,-26 26,-2 q10,-28 26,0 q10,-24 24,2 q10,-18 22,10 q6,-6 8,12 Z" fill="#46a843"/>
+      <circle cx="84" cy="96" r="14" fill="#8e3b1f"/><circle cx="79" cy="91" r="5" fill="#b8582f"/>
+      <circle cx="122" cy="88" r="16" fill="#7a2f19"/><circle cx="116" cy="82" r="5.500" fill="#a94a27"/>
+      <circle cx="160" cy="98" r="13" fill="#8e3b1f"/><circle cx="156" cy="93" r="4.500" fill="#b8582f"/>
+      <rect x="98" y="104" width="14" height="14" rx="3" fill="#ffd54a" transform="rotate(18 105 111)"/>
+      <rect x="138" y="106" width="13" height="13" rx="3" fill="#ffc83a" transform="rotate(-14 144 112)"/>
+      <rect x="62" y="108" width="12" height="12" rx="3" fill="#ffd54a" transform="rotate(30 68 114)"/>
+      <ellipse cx="108" cy="78" rx="9" ry="4" fill="#f3e8ff" transform="rotate(-20 108 78)"/><ellipse cx="146" cy="82" rx="8" ry="3.500" fill="#e9d5ff" transform="rotate(24 146 82)"/>
+      <circle cx="94" cy="72" r="3.500" fill="#2f8a3a"/><circle cx="132" cy="70" r="3" fill="#2f8a3a"/><circle cx="170" cy="82" r="3.500" fill="#2f8a3a"/><circle cx="70" cy="90" r="3" fill="#2f8a3a"/>
+      <path d="M30,128 Q120,100 210,128 A90,82 0 0 1 30,128 Z" fill="url(#gTort)"/>
+      <path d="M48,146 Q120,120 192,146" stroke="#fff" stroke-opacity=".4" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <g transform="translate(150 190) rotate(-10)"><path d="M0,0 a36,36 0 0 1 72,0 Z" fill="#8fc92f"/><path d="M7,0 a29,29 0 0 1 58,0 Z" fill="#eaf7a4"/><path d="M36,0 V-29 M36,0 L16,-21 M36,0 L56,-21" stroke="#bfe05a" stroke-width="2"/></g>
+    </symbol>
+
+    <symbol id="art-guac" viewBox="0 0 240 240">
+      <ellipse cx="120" cy="222" rx="92" ry="10" fill="#000" opacity=".28"/>
+      <g fill="#f8cf62" stroke="#f8cf62" stroke-width="10" stroke-linejoin="round">
+        <path d="M44,40 L104,20 L92,86 Z"/><path d="M116,18 L178,34 L142,88 Z"/><path d="M172,48 L226,78 L180,114 Z"/>
+      </g>
+      <g fill="#e6a53a"><circle cx="82" cy="52" r="2.500"/><circle cx="96" cy="40" r="2"/><circle cx="144" cy="52" r="2.500"/><circle cx="160" cy="40" r="2"/><circle cx="196" cy="80" r="2.500"/><circle cx="184" cy="92" r="2"/></g>
+      <g fill="#2a2a2f"><circle cx="64" cy="190" r="12"/><circle cx="176" cy="190" r="12"/><circle cx="120" cy="204" r="12"/></g>
+      <path d="M20,112 C20,198 220,198 220,112 Z" fill="url(#gStone)"/>
+      <ellipse cx="120" cy="112" rx="100" ry="28" fill="#74747a"/>
+      <ellipse cx="120" cy="114" rx="88" ry="22" fill="#2a2a2f"/>
+      <ellipse cx="120" cy="112" rx="82" ry="19" fill="url(#gGuac)"/>
+      <g fill="#cfee9a"><ellipse cx="92" cy="106" rx="14" ry="5"/><ellipse cx="146" cy="110" rx="16" ry="5"/><ellipse cx="120" cy="118" rx="12" ry="4"/></g>
+      <g><rect x="100" y="102" width="9" height="9" rx="2" fill="#e5484d"/><rect x="152" y="104" width="8" height="8" rx="2" fill="#e5484d"/><rect x="78" y="112" width="8" height="8" rx="2" fill="#e5484d"/>
+      <rect x="128" y="108" width="7" height="7" rx="2" fill="#fff"/><rect x="88" y="100" width="6" height="6" rx="2" fill="#f3e8ff"/><rect x="166" y="112" width="6" height="6" rx="2" fill="#fff"/></g>
+      <g fill="#2f8a3a"><circle cx="116" cy="100" r="3.500"/><circle cx="140" cy="116" r="3"/><circle cx="104" cy="118" r="3"/><circle cx="72" cy="106" r="3"/></g>
+      <g fill="#fff" opacity=".14"><circle cx="46" cy="132" r="3"/><circle cx="70" cy="150" r="2.500"/><circle cx="190" cy="140" r="3"/><circle cx="160" cy="160" r="2"/><circle cx="110" cy="156" r="2.500"/></g>
+    </symbol>
+
+    <symbol id="art-mezcal" viewBox="0 0 240 240">
+      <ellipse cx="120" cy="222" rx="100" ry="10" fill="#000" opacity=".28"/>
+      <ellipse cx="120" cy="198" rx="100" ry="24" fill="#8f3d20"/>
+      <ellipse cx="120" cy="193" rx="92" ry="19" fill="#c9622f"/>
+      <g><path d="M34,192 a22,22 0 0 1 44,0 Z" fill="#ff9a1f"/><path d="M39,192 a17,17 0 0 1 34,0 Z" fill="#ffc062"/><path d="M56,192 V176 M56,192 L44,180 M56,192 L68,180" stroke="#ff9a1f" stroke-width="2"/></g>
+      <g><path d="M164,196 a22,22 0 0 1 44,0 Z" fill="#ff9a1f"/><path d="M169,196 a17,17 0 0 1 34,0 Z" fill="#ffc062"/></g>
+      <path d="M96,196 q20,-14 42,-2 q-4,12 -22,12 q-18,0 -20,-10z" fill="#e8591f"/><g fill="#fff" opacity=".7"><circle cx="110" cy="196" r="1.500"/><circle cx="122" cy="194" r="1.500"/><circle cx="130" cy="200" r="1.500"/></g>
+      <path d="M84,76 H156 L150,150 Q120,168 90,150 Z" fill="url(#gGlass)" stroke="#fff" stroke-opacity=".7" stroke-width="2.500" stroke-linejoin="round"/>
+      <path d="M88,100 H152 L148,148 Q120,162 92,148 Z" fill="url(#gMezc)"/>
+      <ellipse cx="120" cy="100" rx="32" ry="5" fill="#fff0c8"/>
+      <path d="M96,86 L100,128" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+      <path d="M104,62 q-10,-12 0,-22 q10,-10 0,-22 M122,60 q-10,-12 0,-22 q10,-10 0,-22 M140,62 q-8,-10 0,-20 q8,-8 0,-18" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round" fill="none"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ ENTRÉE : vidéo + bouton, puis lecteur flottant ============ -->
+<div class="player" id="player">
+  <video id="mvideo" src="assets/mariachi.mp4" muted loop playsinline preload="auto" aria-label="Vidéo : un mariachi en concert"></video>
+  <div class="player__shade"></div>
+  <div class="player__ctrl" role="group" aria-label="Lecteur vidéo">
+    <button class="pc" id="pcPlay" type="button" aria-label="Mettre la vidéo en pause">
+      <svg class="i-pause" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.500" y="1.500" width="3" height="11" rx="1" fill="currentColor"/><rect x="8.500" y="1.500" width="3" height="11" rx="1" fill="currentColor"/></svg>
+      <svg class="i-play" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.500 1.800v10.400L12 7z" fill="currentColor"/></svg>
+    </button>
+    <div class="pc-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <button class="pc" id="pcMute" type="button" aria-label="Couper le son">
+      <svg class="i-vol" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.600L8 3v10L4.600 10H2z" fill="currentColor"/><path d="M10.200 5.600a3.600 3.600 0 0 1 0 4.800M11.800 3.800a6.200 6.200 0 0 1 0 8.400" stroke="currentColor" stroke-width="1.400" stroke-linecap="round" fill="none"/></svg>
+      <svg class="i-mute" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.600L8 3v10L4.600 10H2z" fill="currentColor"/><path d="M10.500 6l3.500 4M14 6l-3.500 4" stroke="currentColor" stroke-width="1.400" stroke-linecap="round" fill="none"/></svg>
+    </button>
+  </div>
+</div>
+
+<div class="gate" id="gate">
+  <canvas class="gate__embers" id="embersGate" aria-hidden="true"></canvas>
+  <div class="gate__in">
+    <div class="glogo" id="glogo">
+      <div class="glogo__aura" aria-hidden="true"></div>
+      <div class="glogo__float">
+        <div class="glogo__tilt" id="glogoTilt">
+          <img class="glogo__img" src="assets/logo-alive.png" alt="El Camino — Bar · Tapas · Mexicain. Más que un bar, una familia." width="700" height="448">
+          <i class="glogo__shine" aria-hidden="true"></i>
+          <i class="glogo__spark" style="left:22%;top:34%;animation-delay:.6s" aria-hidden="true"></i>
+          <i class="glogo__spark" style="left:50%;top:44%;animation-delay:2.1s" aria-hidden="true"></i>
+          <i class="glogo__spark" style="left:30%;top:66%;animation-delay:3.3s" aria-hidden="true"></i>
+          <i class="glogo__spark" style="left:88%;top:20%;animation-delay:1.3s" aria-hidden="true"></i>
+          <i class="glogo__spark" style="left:76%;top:64%;animation-delay:2.7s" aria-hidden="true"></i>
+        </div>
+      </div>
+    </div>
+    <button class="enter magnetic" id="enterBtn" type="button" aria-label="Entrer sur le site d’El Camino, avec le son">
+      <i class="enter__ring" aria-hidden="true"></i><i class="enter__ring" aria-hidden="true"></i>
+      <span>El Camino</span>
+    </button>
+  </div>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false" aria-label="Mettre en pause les animations">
+  <svg class="mt-pause" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.500" y="1.500" width="3" height="11" rx="1" fill="currentColor"/><rect x="8.500" y="1.500" width="3" height="11" rx="1" fill="currentColor"/></svg>
+  <svg class="mt-play" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.500 1.800v10.400L12 7z" fill="currentColor"/></svg>
+  <span>Pause des animations</span>
+</button>
+
+<!-- ============ NAVIGATION ============ -->
+<div class="gnav">
+  <div class="gnav__in">
+    <a class="gnav__brand" href="#top" aria-label="El Camino — accueil"><img class="gnav__logo" src="assets/logo.jpg" alt="El Camino — Bar · Tapas · Mexicain" width="720" height="461"></a>
+    <nav class="gnav__links" aria-label="Navigation principale">
+      <a href="#top">Accueil</a><a href="#menu">La carte</a><a href="#equipe">Équipe</a><a href="#soirees">Soirées</a><a href="#recrutement">Recrutement</a><a href="#infos">Infos</a>
+    </nav>
+    <a class="gnav__status" href="#infos"><span class="dot-live" data-live></span><span data-status-short>Ouvert ce soir</span></a>
+  </div>
+</div>
+
+<nav class="lnav" id="lnav" aria-label="Sections">
+  <div class="lnav__in">
+    <a class="lnav__title" href="#top" aria-label="El Camino — accueil"><img class="lnav__logo" src="assets/logo.jpg" alt="" width="720" height="461"></a>
+    <div class="lnav__links" id="lnavLinks">
+      <a href="#tequila">Tequila</a><a href="#menu">Carte</a><a href="#vip">VIP</a><a href="#equipe">Équipe</a><a href="#soirees">Soirées</a><a href="#recrutement">Recrutement</a><a href="#classement">Classement</a><a href="#infos">Infos</a>
+      <i class="lnav__ind" id="lnavInd"></i>
+    </div>
+    <div class="lnav__right">
+      <button class="nbtn" id="cartBtn" type="button" aria-label="Ouvrir le panier"><svg width="20" height="20" aria-hidden="true"><use href="#ico-bag"/></svg><b class="nbtn__badge" id="cartBadge" hidden>0</b></button>
+      <button class="nbtn nbtn--acct" id="acctBtn" type="button" aria-label="Connexion"><svg width="20" height="20" aria-hidden="true"><use href="#ico-user"/></svg><span class="nbtn__txt" id="acctTxt">Connexion</span></button>
+      <a class="pill magnetic" href="#reserver">Réserver</a>
+      <button class="lnav__burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menuOverlay"><i></i><i></i></button>
+    </div>
+  </div>
+</nav>
+
+<div class="menu-overlay" id="menuOverlay">
+  <a href="#carte">Incontournables</a><a href="#tequila">Tequila</a><a href="#menu">La carte</a><a href="#vip">Carte VIP</a><a href="#equipe">Équipe</a><a href="#soirees">Soirées</a><a href="#recrutement">Recrutement</a><a href="#classement">Classement</a><a href="#infos">Infos</a><a href="#reserver" class="is-cta">Réserver</a><button class="menu-overlay__app" type="button" data-install hidden>Installer l’appli</button>
+</div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" aria-label="Accueil">
+  <div class="hero__glow hero__glow--a" data-layer data-depth=".25" data-speed=".15"></div>
+  <div class="hero__glow hero__glow--b" data-layer data-depth=".5" data-speed=".1"></div>
+  <div class="hero__glow hero__glow--c" data-layer data-depth=".35" data-speed=".1"></div>
+
+  <div class="hero__sun" data-layer data-depth=".18" data-speed=".38" aria-hidden="true"><div class="hero__sun-disc"></div></div>
+
+  <svg class="land land--far" viewBox="0 0 1600 360" preserveAspectRatio="xMidYMax slice" data-layer data-depth=".2" data-speed=".12" aria-hidden="true">
+    <path d="M0,200 L90,200 L120,150 L260,150 L290,200 L420,200 L470,120 L610,120 L650,200 L800,215 L900,215 L940,160 L1100,160 L1140,215 L1280,215 L1320,140 L1460,140 L1500,210 L1600,200 V360 H0 Z" fill="url(#gRidgeFar)"/>
+    <path d="M0,200 L90,200 L120,150 L260,150 L290,200 L420,200 L470,120 L610,120 L650,200 L800,215 L900,215 L940,160 L1100,160 L1140,215 L1280,215 L1320,140 L1460,140 L1500,210 L1600,200" fill="none" stroke="rgba(255,170,90,.38)" stroke-width="1.500"/>
+  </svg>
+  <svg class="land land--mid" viewBox="0 0 1600 360" preserveAspectRatio="xMidYMax slice" data-layer data-depth=".4" data-speed=".06" aria-hidden="true">
+    <path d="M0,250 C200,210 380,270 600,240 C820,210 1000,270 1220,235 C1400,205 1500,250 1600,235 V360 H0Z" fill="#200817"/>
+    <g style="color:#1a0613"><use href="#saguaro" transform="translate(250 252) scale(.8)"/><use href="#saguaro" transform="translate(720 244) scale(1)"/><use href="#saguaro" transform="translate(1320 238) scale(.9)"/><use href="#nopal" transform="translate(1000 262) scale(.8)"/></g>
+  </svg>
+  <svg class="land land--near" viewBox="0 0 1600 360" preserveAspectRatio="xMidYMax slice" data-layer data-depth=".7" data-speed="0" aria-hidden="true">
+    <path d="M0,300 C250,280 420,320 700,305 C980,290 1200,325 1600,295 V360 H0Z" fill="#0b0309"/>
+    <g style="color:#0b0309" class="sway-group">
+      <g transform="translate(150 312) scale(1.2)"><use class="sway" href="#rosette"/></g>
+      <g transform="translate(860 320) scale(.9)"><use class="sway sway--2" href="#rosette"/></g>
+      <g transform="translate(1470 308) scale(1.4)"><use class="sway sway--3" href="#rosette"/></g>
+      <g transform="translate(400 334) scale(.62)"><use class="sway" href="#rosette"/></g>
+      <g transform="translate(1250 334) scale(.66)"><use class="sway sway--2" href="#rosette"/></g>
+      <use href="#nopal" transform="translate(1040 326) scale(.9)"/>
+    </g>
+  </svg>
+
+  <canvas class="embers" id="embersHero" aria-hidden="true"></canvas>
+  <svg class="garland" id="garlandHero" viewBox="0 0 1600 220" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+
+  <div class="hero__copy" id="heroCopy">
+    <div class="wrap">
+      <p class="hero__label hero-in" style="--d:0"><svg width="26" height="26"><use href="#ico-sun"/></svg>El Camino</p>
+      <h1 class="hero__title" id="heroTitle" data-split="chars" style="--bd:.55s">Le Mexique, une <span class="grad">bouchée</span> à la fois.</h1>
+      <p class="hero__sub hero-in" style="--d:350">Tapas à partager, tequila à la bouteille et nuits qui s’étirent. Bar à tapas mexicain à Townsend, ouvert jusqu’à 2&nbsp;h.</p>
+      <div class="hero__links hero-in" style="--d:480">
+        <a class="flink" href="#carte"><span>Découvrir la carte</span><i>›</i></a>
+        <a class="flink" href="#ambiance"><svg class="play" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.2)" stroke="currentColor"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg><span>Vivre la soirée</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="capsule hero-in" style="--d:700">
+    <div class="capsule__status"><span class="dot-live" data-live></span><span data-status-long>Ouvert ce soir · 18 h – 2 h</span></div>
+    <span class="capsule__price">Tapas dès <b>10&nbsp;$</b></span>
+    <a class="pill pill--lg magnetic" href="#reserver">Réserver</a>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+</section>
+
+<!-- ============ MANIFESTE ============ -->
+<section class="statement" id="apercu">
+  <div class="wrap">
+    <p class="kicker-label reveal">Bienvenue</p>
+    <p class="statement__text" id="statementText">El Camino, c’est <em>la route</em> qui mène au Mexique sans quitter Townsend. Des tapas à partager, de la tequila à la bouteille, et une salle qui <em>ne dort pas</em> avant minuit.</p>
+    <a class="link reveal" href="#carte">Voir les incontournables <i>›</i></a>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee__row">
+    <div class="marquee__group">
+      <div class="marquee__item"><span>Tacos</span><svg><use href="#ico-sun"/></svg><span>Tequila</span><svg><use href="#ico-chili"/></svg><span>Burger</span><svg><use href="#ico-sun"/></svg><span>Mojito</span><svg><use href="#ico-chili"/></svg></div>
+    </div>
+  </div>
+  <div class="marquee__row marquee__row--outline">
+    <div class="marquee__group">
+      <div class="marquee__item"><span>Maïs grillé</span><svg><use href="#ico-chili"/></svg><span>Doritos</span><svg><use href="#ico-sun"/></svg><span>Champagne</span><svg><use href="#ico-chili"/></svg><span>Piña colada</span><svg><use href="#ico-sun"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INCONTOURNABLES (défilement horizontal épinglé) ============ -->
+<section class="picks" id="carte">
+  <div class="wrap picks__head">
+    <h2 class="t-section" data-split="words">Les incontournables.</h2>
+    <p class="lead reveal" style="--d:120">Cinq assiettes à partager et une bouteille phare. Cuisinées minute, servies quand elles sont prêtes — jamais avant.</p>
+    <a class="link reveal" style="--d:200" href="#menu">Voir toute la carte <i>›</i></a>
+  </div>
+
+  <div class="picks__pin" id="picksPin">
+    <div class="picks__sticky">
+      <div class="picks__track" id="picksTrack"></div>
+
+      <div class="rail">
+        <button class="ctrl-circle" id="picksPrev" type="button" aria-label="Assiette précédente">‹</button>
+        <div class="progress-capsule" id="picksDots" role="group" aria-label="Progression"></div>
+        <button class="ctrl-circle" id="picksNext" type="button" aria-label="Assiette suivante">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHAPITRE TEQUILA ============ -->
+<section class="mezcal" id="tequila" aria-label="Tequila">
+  <div class="mezcal__sticky">
+    <div class="mezcal__glow" id="mzGlow"></div>
+    <canvas class="embers" id="embersMz" aria-hidden="true"></canvas>
+    <div class="mezcal__copy">
+      <p class="mezcal__kicker">Tequila</p>
+      <h2 class="mezcal__title">
+        <span class="mezcal__line">Agave.</span>
+        <span class="mezcal__line">Pur feu.</span>
+      </h2>
+      <p class="mezcal__lead mezcal__line">L’alcool phare de la maison. La bouteille arrive à table avec citron vert, sel et sangrita — pour partager, ou pas.</p>
+    </div>
+    <svg class="mezcal__agave" id="mzAgave" viewBox="-460 -430 920 450" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g id="mzLeaves"></g></svg>
+    <div class="mezcal__stats" id="mzStats">
+      <div><b data-count="99" data-suffix=" $">0</b><span>la bouteille</span></div>
+      <div><b data-count="4">0</b><span>spiritueux à 99 $</span></div>
+      <div><b data-count="100" data-suffix=" %">0</b><span>agave</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LA CARTE ============ -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <header class="menu__head">
+      <h2 class="t-section" data-split="words">La carte, en entier.</h2>
+      <p class="lead reveal" style="--d:100">Les tapas se partagent, le bar se déguste. Survolez un plat pour le voir de plus près.</p>
+      <div class="tabs reveal" id="tabs" role="tablist" aria-label="Rubriques de la carte" style="--d:180"><i class="tabs__thumb" id="tabsThumb"></i></div>
+      <p class="menu__note" id="menuNote" aria-live="polite"></p>
+    </header>
+
+    <div class="menu__grid">
+      <aside class="menu__panel reveal reveal--scale" id="menuPanel" aria-hidden="true">
+        <div class="panel__photos" id="panelPhotos"></div>
+        <div class="panel__cap"><span id="panelTitle">Tapas</span><small id="panelCount"></small></div>
+      </aside>
+      <div class="menu__lists" id="menuLists"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARTE VIP : créations hors carte ============ -->
+<section class="vip" id="vip">
+  <div class="vip__glow" aria-hidden="true"></div>
+  <div class="wrap vip__in">
+    <div class="vip__copy">
+      <p class="vip__badge reveal"><svg width="16" height="16" aria-hidden="true"><use href="#ico-star"/></svg>Réservé aux VIP</p>
+      <h2 class="t-section" data-split="words">Un plat qui n’est pas sur la carte ?</h2>
+      <p class="lead lead--light reveal" style="--d:100">Les membres VIP peuvent demander une création : une assiette, un plat, un cocktail imaginé rien que pour eux. La cuisine étudie la demande, annonce un prix — ou la refuse.</p>
+      <ol class="vip__steps reveal" style="--d:180">
+        <li><b>1</b><span>Vous décrivez votre idée</span></li>
+        <li><b>2</b><span>L’équipe accepte ou refuse, et fixe le prix</span></li>
+        <li><b>3</b><span>La réponse arrive dans « Mon compte »</span></li>
+      </ol>
+    </div>
+
+    <div class="vip__card reveal reveal--scale" id="vipCard" style="--d:160">
+      <div class="vip__state" id="vipGuest">
+        <h3>Connectez-vous pour continuer</h3>
+        <p>La carte VIP est liée à votre compte : connectez-vous avec Steam pour savoir si elle vous est ouverte.</p>
+        <button class="pill pill--lg" type="button" data-login>Se connecter avec Steam</button>
+      </div>
+      <div class="vip__state" id="vipLocked" hidden>
+        <h3>Cette carte est réservée aux VIP</h3>
+        <p>Votre rang actuel : <b id="vipRank">Client</b>. Pour devenir VIP, parlez-en à l’équipe sur le Discord du restaurant.</p>
+        <a class="pill pill--lg" href="https://discord.gg/989G9VyNq" target="_blank" rel="noopener noreferrer">Ouvrir le Discord</a>
+      </div>
+      <form class="vip__form" id="vipForm" hidden novalidate>
+        <h3>Votre création</h3>
+        <label class="flab"><span>Nom du plat</span><input class="field" id="vipTitle" name="title" type="text" maxlength="80" placeholder="Ex. : Tacos de homard flambés à la tequila" autocomplete="off"></label>
+        <label class="flab"><span>Décrivez-le</span><textarea class="field" id="vipNote" name="note" rows="4" maxlength="800" placeholder="Ingrédients, goûts, allergies, présentation…"></textarea></label>
+        <div class="vip__row">
+          <label class="flab"><span>Pour combien de personnes ?</span><input class="field" id="vipGuests" name="guests" type="number" inputmode="numeric" min="1" max="100" placeholder="Facultatif"></label>
+          <label class="flab"><span>Pour quel jour ?</span><input class="field" id="vipDate" name="date" type="date"></label>
+        </div>
+        <p class="form__err" id="vipErr" role="alert"></p>
+        <button class="pill pill--lg pill--block" type="submit">Envoyer ma demande de création</button>
+        <p class="form__note">Vous pouvez avoir 3 demandes en attente au maximum.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÉQUIPE ============ -->
+<section class="team" id="equipe">
+  <div class="wrap">
+    <header class="team__head">
+      <p class="kicker-label reveal">L’équipe</p>
+      <h2 class="t-section" data-split="words">Les visages d’El Camino.</h2>
+      <p class="lead reveal" style="--d:100">Derrière le bar, aux fourneaux ou à l’accueil : ceux qui font tourner la maison, du premier tacos à la dernière tournée.</p>
+    </header>
+
+    <div class="team__grid">
+      <article class="mate mate--ceo reveal" style="--d:120">
+        <div class="mate__ph"><img src="assets/equipe/liam-guzman.jpg" alt="Liam Guzman, patron et CEO d’El Camino" width="800" height="1000" loading="lazy"></div>
+        <div class="mate__cap"><span class="mate__role">Patron · CEO</span><h3>Liam Guzman</h3></div>
+      </article>
+      <article class="mate reveal" style="--d:0">
+        <div class="mate__ph"><img src="assets/equipe/sami-lambardo.jpg" alt="Sami Lambardo, associé d’El Camino" width="800" height="1000" loading="lazy"></div>
+        <div class="mate__cap"><span class="mate__role">Associé</span><h3>Sami Lambardo</h3></div>
+      </article>
+      <article class="mate reveal" style="--d:240">
+        <div class="mate__ph"><img src="assets/equipe/carlos-morales.jpg" alt="Carlos Morales, manager d’El Camino" width="800" height="1000" loading="lazy"></div>
+        <div class="mate__cap"><span class="mate__role">Manager</span><h3>Carlos Morales</h3></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AMBIANCE : du jour à la nuit ============ -->
+<section class="night" id="ambiance" aria-label="Une soirée à El Camino">
+  <div class="night__sticky" id="nightStick">
+    <div class="night__stars" id="nightStars" aria-hidden="true"></div>
+    <div class="night__sun" id="nightSun" aria-hidden="true"></div>
+    <div class="night__moon" id="nightMoon" aria-hidden="true"></div>
+
+    <svg class="night__scene" id="nightScene" viewBox="0 0 1600 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path d="M0,330 C200,290 360,340 560,320 C760,300 900,350 1100,325 C1300,300 1460,340 1600,320 V520 H0Z" fill="#170b24" opacity=".9"/>
+      <path d="M930,240 H1000 V226 H1070 V240 H1170 V226 H1240 V240 H1420 V470 H930 Z" fill="#0e0717"/>
+      <g class="lit"><path d="M978,380 V322 a28,28 0 0 1 56,0 V380Z"/><path d="M1118,470 V352 a40,40 0 0 1 80,0 V470Z"/><path d="M1286,380 V322 a28,28 0 0 1 56,0 V380Z"/></g>
+      <g fill="#0e0717"><rect x="1100" y="300" width="116" height="6"/><rect x="1260" y="400" width="100" height="6"/></g>
+      <path id="wirePath" d="M40,150 Q480,330 925,238" fill="none" stroke="rgba(0,0,0,.55)" stroke-width="2"/>
+      <g class="bulbs" id="bulbs"></g>
+      <rect x="34" y="150" width="9" height="330" fill="#0e0717"/>
+      <path d="M0,458 C300,442 600,472 900,456 C1200,440 1400,472 1600,454 V520 H0Z" fill="#07030c"/>
+      <g style="color:#07030c">
+        <use href="#rosette" transform="translate(300 472) scale(.95)"/>
+        <use href="#saguaro" transform="translate(620 474) scale(1.1)"/>
+        <use href="#nopal" transform="translate(760 478) scale(.8)"/>
+        <use href="#rosette" transform="translate(1500 470) scale(1.1)"/>
+        <use href="#saguaro" transform="translate(120 476) scale(.9)"/>
+      </g>
+    </svg>
+
+    <div class="night__copy">
+      <p class="kicker-label kicker-label--light">Une soirée à El Camino</p>
+      <div class="night__time" id="nightTime" aria-hidden="true"><span>18h</span></div>
+      <div class="night__stages">
+        <div class="stage is-on" data-stage="0"><h3>Apéro.</h3><p>L’heure dorée sur la terrasse. Une tequila, deux tapas, le soleil qui tombe doucement derrière les agaves.</p></div>
+        <div class="stage" data-stage="1"><h3>Fiesta.</h3><p>La salle se remplit, les guirlandes s’allument. Les assiettes circulent, le DJ prend la main.</p></div>
+        <div class="stage" data-stage="2"><h3>Noche.</h3><p>Dernière tournée, première danse. Les lumières restent allumées jusqu’à 2&nbsp;h du matin.</p></div>
+      </div>
+    </div>
+    <div class="night__rail" id="nightRail" aria-hidden="true"><i></i><span style="top:0%">18h</span><span style="top:50%">21h</span><span style="top:100%">00h</span></div>
+  </div>
+</section>
+
+<!-- ============ SOIRÉES ============ -->
+<section class="events" id="soirees">
+  <div class="wrap">
+    <header class="events__head">
+      <h2 class="t-section" data-split="words">Chaque soir, une bonne raison de rester.</h2>
+      <p class="lead reveal" style="--d:100">Du mardi au dimanche, la maison change de rythme. Et pour vos propres événements, la Maison 57 de Harlington Street ouvre ses portes.</p>
+    </header>
+
+    <div class="bento" data-stagger>
+      <article class="ev ev--a spot reveal">
+        <svg class="ev__art ev__art--taco" viewBox="0 0 240 240" aria-hidden="true"><use href="#art-taco"/></svg>
+        <p class="eyebrow">Chaque mardi</p>
+        <h3>Taco Tuesday</h3>
+        <p>Le mardi, les tacos poulet guacamole sont à l’honneur. Jusqu’à épuisement du maïs.</p>
+        <a class="link" href="#reserver" data-book-tab="table">Réserver un mardi <i>›</i></a>
+      </article>
+      <article class="ev ev--b ev--dark spot reveal">
+        <svg class="ev__art ev__art--mezcal" viewBox="0 0 240 240" aria-hidden="true"><use href="#art-mezcal"/></svg>
+        <p class="eyebrow">Chaque jeudi</p>
+        <h3>Tequila Club</h3>
+        <p>Trois tequilas, un maître de dégustation.</p>
+        <a class="link link--dark" href="#reserver" data-book-tab="table">S’inscrire <i>›</i></a>
+      </article>
+      <article class="ev ev--c ev--pink spot reveal">
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="eyebrow">Chaque vendredi</p>
+        <h3>Noche Latina</h3>
+        <p>Cumbia, salsa, reggaeton.</p>
+        <a class="link link--dark" href="#reserver" data-book-tab="table">Réserver <i>›</i></a>
+      </article>
+      <article class="ev ev--d ev--dark ev--glow spot reveal">
+        <div class="vinyl" aria-hidden="true"><i></i></div>
+        <p class="eyebrow">Chaque samedi</p>
+        <h3>Mariachi &amp; DJ</h3>
+        <p>Un trio de mariachis à 21&nbsp;h, puis la piste jusqu’à 2&nbsp;h. Réservation conseillée.</p>
+        <a class="link link--dark" href="#reserver" data-book-tab="table">Réserver un samedi <i>›</i></a>
+      </article>
+      <article class="ev ev--e spot reveal">
+        <svg class="ev__art ev__art--guac" viewBox="0 0 240 240" aria-hidden="true"><use href="#art-guac"/></svg>
+        <p class="eyebrow">Chaque dimanche · dès 11 h</p>
+        <h3>Brunch mexicain</h3>
+        <p>Chilaquiles, huevos rancheros et micheladas. Le dimanche, on prend son temps.</p>
+        <a class="link" href="#reserver" data-book-tab="table">Réserver un brunch <i>›</i></a>
+      </article>
+    </div>
+
+    <div class="evcta reveal">
+      <div>
+        <p class="eyebrow">Maison 57 · Harlington Street</p>
+        <h3>Un événement à organiser ?</h3>
+        <p>Anniversaire, soirée privée, réception, partenariat : envoyez votre demande, l’équipe vous répond.</p>
+      </div>
+      <a class="pill pill--lg magnetic" href="#reserver" data-book-tab="event">Demander un événement</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RÉSERVATION ============ -->
+<section class="book" id="reserver">
+  <div class="book__glow" aria-hidden="true"></div>
+  <canvas class="embers" id="embersBook" aria-hidden="true"></canvas>
+  <svg class="garland garland--book" id="garlandBook" viewBox="0 0 1600 220" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+  <div class="wrap book__in">
+    <p class="mezcal__kicker">Réserver</p>
+    <h2 class="t-cine" data-split="words">Une table vous attend.</h2>
+    <p class="lead lead--light reveal" style="--d:150">Choisissez un soir, une heure — ou lancez la demande d’un événement. Chaque demande est validée par l’équipe.</p>
+
+    <div class="tabs tabs--dark reveal" id="bookTabs" role="tablist" aria-label="Type de demande" style="--d:180">
+      <i class="tabs__thumb" id="bookThumb"></i>
+      <button class="tab" role="tab" id="btab-table" aria-selected="true" aria-controls="panelTable" type="button">Une table</button>
+      <button class="tab" role="tab" id="btab-event" aria-selected="false" aria-controls="panelEvent" type="button" tabindex="-1">Un événement</button>
+    </div>
+
+    <!-- table au restaurant -->
+    <div class="bookpanel" id="panelTable" role="tabpanel" aria-labelledby="btab-table">
+      <p class="bookaddr"><svg width="18" height="18" aria-hidden="true"><use href="#ico-pin"/></svg><span><b>Le restaurant</b> · 21 Diger Street, Townsend, Tennessee, USA</span></p>
+
+      <form class="form reveal reveal--scale" id="bookForm" novalidate style="--d:200">
+        <div class="form__fields" id="formFields">
+          <div class="fgroup"><div class="flabel" id="lblDay">Jour</div><div class="chips" id="dayChips" role="group" aria-labelledby="lblDay"></div></div>
+          <div class="fgroup"><div class="flabel" id="lblTime">Heure</div><div class="chips" id="timeChips" role="group" aria-labelledby="lblTime"></div></div>
+          <div class="fgroup fgroup--row">
+            <div>
+              <div class="flabel" id="lblGuests">Couverts</div>
+              <div class="stepper" role="group" aria-labelledby="lblGuests">
+                <button type="button" id="minus" aria-label="Une personne de moins">−</button>
+                <output id="guests" aria-live="polite">2 personnes</output>
+                <button type="button" id="plus" aria-label="Une personne de plus">+</button>
+              </div>
+            </div>
+            <div class="who" data-who>
+              <div class="flabel">Au nom de</div>
+              <div class="who__box"><span data-who-name>Connectez-vous avec Steam</span><button class="who__btn" type="button" data-login>Connexion</button></div>
+            </div>
+          </div>
+          <label class="fgroup flab-block"><span class="flabel">Un mot pour l’équipe (facultatif)</span><input class="field" id="bookNote" type="text" maxlength="300" placeholder="Allergie, anniversaire, table près de la fenêtre…" autocomplete="off"></label>
+          <p class="form__err" id="bookErr" role="alert"></p>
+          <button class="pill pill--lg pill--block magnetic" type="submit">Envoyer ma demande de table</button>
+          <p class="form__note">Pour plus de 12 personnes, faites plutôt une demande d’événement.</p>
+        </div>
+
+        <div class="ticket" id="ticket" hidden>
+          <div class="ticket__stub"><small>Table pour</small><b id="tkGuests">4</b><span id="tkTime">20 h 30</span></div>
+          <div class="ticket__main">
+            <p class="eyebrow" id="tkCode">¡Recibido!</p>
+            <h3 id="tkTitle">Demande envoyée.</h3>
+            <p id="tkText">Mercredi 17 — 20 h 30.</p>
+            <div class="ticket__bar" aria-hidden="true"></div>
+            <button class="link link--btn" type="button" id="tkReset">Faire une autre demande <i>›</i></button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- événement à Harlington -->
+    <div class="bookpanel" id="panelEvent" role="tabpanel" aria-labelledby="btab-event" hidden>
+      <p class="bookaddr"><svg width="18" height="18" aria-hidden="true"><use href="#ico-pin"/></svg><span><b>Les événements</b> · Harlington Street, Maison 57, Townsend, Tennessee, USA</span></p>
+
+      <div class="evform">
+        <figure class="evform__poster">
+          <button type="button" data-lightbox="assets/evenements/evenement.jpg" data-cap="Les événements à la Maison 57 — Harlington Street" aria-label="Agrandir l’affiche des événements">
+            <img src="assets/evenements/evenement.jpg" alt="Affiche des événements d’El Camino à la Maison 57, Harlington Street" width="1100" height="1100" loading="lazy">
+            <span class="job__zoom">Agrandir</span>
+          </button>
+        </figure>
+
+        <form class="form form--event" id="eventForm" novalidate>
+          <div class="form__fields" id="eventFields">
+            <label class="fgroup flab-block"><span class="flabel">Type d’événement</span>
+              <select class="field" id="evType" name="type"><option value="">Choisissez…</option></select></label>
+            <div class="fgroup fgroup--cols">
+              <label class="flab-block"><span class="flabel">Date souhaitée</span><input class="field" id="evDate" name="date" type="date"></label>
+              <label class="flab-block"><span class="flabel">Invités</span><input class="field" id="evGuests" name="guests" type="number" inputmode="numeric" min="5" max="300" value="20"></label>
+            </div>
+            <label class="fgroup flab-block"><span class="flabel">Décrivez votre événement</span><textarea class="field" id="evNote" name="note" rows="4" maxlength="1000" placeholder="Thème, ambiance, horaires, musique, buffet, budget…"></textarea></label>
+            <div class="who" data-who>
+              <div class="flabel">Au nom de</div>
+              <div class="who__box"><span data-who-name>Connectez-vous avec Steam</span><button class="who__btn" type="button" data-login>Connexion</button></div>
+            </div>
+            <p class="form__err" id="evErr" role="alert"></p>
+            <button class="pill pill--lg pill--block magnetic" type="submit">Envoyer ma demande d’événement</button>
+            <p class="form__note">De 5 à 300 invités. L’équipe répond dans « Mon compte ».</p>
+          </div>
+          <div class="ticket ticket--event" id="evTicket" hidden>
+            <div class="ticket__stub"><small>Événement</small><b id="evtGuests">20</b><span>invités</span></div>
+            <div class="ticket__main">
+              <p class="eyebrow" id="evtCode">¡Recibido!</p>
+              <h3>Demande envoyée.</h3>
+              <p id="evtText"></p>
+              <div class="ticket__bar" aria-hidden="true"></div>
+              <button class="link link--btn" type="button" id="evtReset">Faire une autre demande <i>›</i></button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECRUTEMENT ============ -->
+<section class="jobs" id="recrutement">
+  <div class="wrap">
+    <header class="team__head">
+      <p class="kicker-label reveal">Recrutement</p>
+      <h2 class="t-section" data-split="words">On recrute.</h2>
+      <p class="lead reveal" style="--d:100">El Camino cherche un barman et un cuisinier. Cliquez sur une affiche pour la lire en grand, puis postulez directement ici, sur le site (ou via notre Discord).</p>
+    </header>
+
+    <div class="jobs__grid">
+      <article class="job reveal" style="--d:0">
+        <button class="job__poster" type="button" data-lightbox="assets/recrutement/barman.jpg" data-cap="Recrutement — Barman" aria-label="Agrandir l’affiche : recrutement barman">
+          <img src="assets/recrutement/barman.jpg" alt="Affiche de recrutement : barman" width="1000" height="1250" loading="lazy">
+          <span class="job__zoom">Agrandir</span>
+        </button>
+        <div class="job__txt"><p class="eyebrow" data-job-state="barman">Poste ouvert</p><h3>Barman</h3><p>Cocktails, bouteilles et bonne humeur : derrière le comptoir, c’est vous qui donnez le ton de la soirée.</p><button class="pill job__apply" type="button" data-apply="barman">Postuler sur le site</button></div>
+      </article>
+      <article class="job reveal" style="--d:140">
+        <button class="job__poster" type="button" data-lightbox="assets/recrutement/cuisinier.jpg" data-cap="Recrutement — Cuisinier" aria-label="Agrandir l’affiche : recrutement cuisinier">
+          <img src="assets/recrutement/cuisinier.jpg" alt="Affiche de recrutement : cuisinier" width="1000" height="1250" loading="lazy">
+          <span class="job__zoom">Agrandir</span>
+        </button>
+        <div class="job__txt"><p class="eyebrow" data-job-state="cuisinier">Poste ouvert</p><h3>Cuisinier</h3><p>Tacos, burgers, maïs grillé : les plats d’El Camino sortent de vos mains, cuisinés minute.</p><button class="pill job__apply" type="button" data-apply="cuisinier">Postuler sur le site</button></div>
+      </article>
+      <aside class="job job--cta reveal" style="--d:280">
+        <svg class="job__disc" width="54" height="54" aria-hidden="true"><use href="#ico-discord"/></svg>
+        <p class="eyebrow">Plutôt Discord ?</p>
+        <h3>Postulez aussi via notre Discord.</h3>
+        <p>Rejoignez le Discord du restaurant, puis ouvrez un ticket dans <b>#📝・candidatures</b>. L’équipe vous répond là-bas.</p>
+        <a class="pill pill--lg pill--discord magnetic" href="https://discord.gg/989G9VyNq" target="_blank" rel="noopener noreferrer">Rejoindre le Discord</a>
+        <a class="job__url" href="https://discord.gg/989G9VyNq" target="_blank" rel="noopener noreferrer">discord.gg/989G9VyNq</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLASSEMENT ============ -->
+<section class="board" id="classement">
+  <div class="wrap">
+    <header class="team__head">
+      <p class="kicker-label kicker-label--light reveal">Classement</p>
+      <h2 class="t-section" data-split="words">Les plus gourmands.</h2>
+      <p class="lead lead--light reveal" style="--d:100">Ceux qui commandent le plus chez El Camino. Seules les commandes acceptées par l’équipe comptent.</p>
+    </header>
+    <div class="podium" id="podium" hidden></div>
+    <ol class="board__list" id="boardList"></ol>
+    <div class="board__empty" id="boardEmpty">
+      <p>Le classement attend son premier gourmand.</p>
+      <a class="pill pill--lg" href="#carte">Passer une commande</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERIE (masquée tant qu'aucun média n'est publié) ============ -->
+<section class="gallery" id="galerie" hidden>
+  <div class="wrap">
+    <header class="team__head">
+      <p class="kicker-label reveal">Galerie</p>
+      <h2 class="t-section" data-split="words">El Camino en images.</h2>
+    </header>
+    <div class="gallery__grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ============ INFOS ============ -->
+<section class="info" id="infos">
+  <div class="wrap">
+    <header class="events__head">
+      <h2 class="t-section" data-split="words">Nous trouver.</h2>
+      <p class="lead reveal" style="--d:100">Deux adresses à Townsend : une pour dîner, une pour faire la fête.</p>
+    </header>
+    <div class="info__grid" data-stagger>
+      <article class="icard icard--photo reveal spot">
+        <div class="icard__photo"><img src="assets/restaurant/facade.jpg" alt="Façade du restaurant El Camino, enseigne verte et jaune" width="1600" height="745" loading="lazy"></div>
+        <div class="icard__txt">
+          <p class="eyebrow">Le restaurant · réservation de tables</p>
+          <h3>21 Diger Street<br>Townsend, Tennessee, USA</h3>
+          <p>Tapas, bar et grandes tablées : c’est ici qu’on vient dîner.</p>
+          <a class="link" href="#reserver" data-book-tab="table">Réserver une table <i>›</i></a>
+        </div>
+      </article>
+
+      <article class="icard icard--map icard--photo reveal spot">
+        <div class="icard__photo"><img src="assets/evenements/harlington.jpg" alt="Salle des événements El Camino à la Maison 57 : le mur rouge avec l’enseigne El Camino" width="1145" height="684" loading="lazy"></div>
+        <div class="icard__txt">
+          <p class="eyebrow">Les événements · toutes les demandes</p>
+          <h3>Harlington Street, Maison 57<br>Townsend, Tennessee, USA</h3>
+          <p>Anniversaires, soirées privées, réceptions : tous les événements se passent à cette adresse.</p>
+          <a class="link" href="#reserver" data-book-tab="event">Demander un événement <i>›</i></a>
+        </div>
+      </article>
+
+      <article class="icard reveal spot">
+        <p class="eyebrow">Horaires</p>
+        <ul class="hours" id="hours">
+          <li data-d="1"><span>Lundi</span><span>Fermé</span></li>
+          <li data-d="2"><span>Mardi</span><span>18 h – 1 h</span></li>
+          <li data-d="3"><span>Mercredi</span><span>18 h – 1 h</span></li>
+          <li data-d="4"><span>Jeudi</span><span>18 h – 1 h</span></li>
+          <li data-d="5"><span>Vendredi</span><span>18 h – 2 h</span></li>
+          <li data-d="6"><span>Samedi</span><span>18 h – 2 h</span></li>
+          <li data-d="0"><span>Dimanche</span><span>11 h – 23 h</span></li>
+        </ul>
+        <p class="open-now"><span class="dot-live" data-live></span><span data-status-long>—</span></p>
+      </article>
+
+      <article class="icard reveal spot">
+        <p class="eyebrow">Contact</p>
+        <h3>Hola.</h3>
+        <ul class="contact">
+          <li>
+            <span class="contact__k">Téléphone</span>
+            <a class="link" href="tel:+16325549418">+1 (632) 554-9418</a>
+          </li>
+          <li>
+            <span class="contact__k">Discord du restaurant</span>
+            <a class="link" href="https://discord.gg/989G9VyNq" target="_blank" rel="noopener noreferrer">discord.gg/989G9VyNq <i>›</i></a>
+          </li>
+          <li>
+            <span class="contact__k">Liam Guzman · Patron · Discord</span>
+            <button class="copy" type="button" data-copy="L8KLLRN" aria-label="Copier le pseudo Discord de Liam Guzman : L8KLLRN"><b>L8KLLRN</b><span>Copier</span></button>
+          </li>
+        </ul>
+        <p>Une question, une privatisation, un groupe nombreux : appelez-nous ou écrivez-nous sur Discord.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__mark" id="footMark" aria-hidden="true">EL CAMINO</div>
+  <div class="wrap">
+    <div class="foot__cols">
+      <div><h4>Explorer</h4><a href="#carte">Les incontournables</a><a href="#menu">La carte</a><a href="#vip">Carte VIP</a><a href="#equipe">L’équipe</a></div>
+      <div><h4>Sur place</h4><a href="#soirees">Soirées</a><a href="#reserver">Réserver</a><a href="#recrutement">Recrutement</a><a href="#classement">Classement</a></div>
+      <div><h4>El Camino</h4><span>21 Diger Street, Townsend, Tennessee, USA</span><span>Événements : Harlington Street, Maison 57</span><a href="https://discord.gg/989G9VyNq" target="_blank" rel="noopener noreferrer">Discord du restaurant</a><button class="foot__app" type="button" data-install hidden>Installer l’appli sur mon téléphone</button></div>
+    </div>
+    <div class="foot__legal">
+      <span>© 2026 El Camino · Townsend, Tennessee. Établissement fictif. Photos des plats et boissons : Pexels.</span>
+      <a href="#top" class="foot__top">Retour en haut ↑</a>
+    </div>
+  </div>
+</footer>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<!-- ============ NOTIFICATIONS ============ -->
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<!-- ============ CONNEXION STEAM ============ -->
+<dialog class="dlg" id="dlgLogin" aria-labelledby="dlgLoginT">
+  <button class="dlg__x" type="button" data-close aria-label="Fermer">×</button>
+  <div class="dlg__body">
+    <div class="dlg__ico dlg__ico--steam"><svg width="34" height="34" aria-hidden="true"><use href="#ico-steam"/></svg></div>
+    <h3 id="dlgLoginT">Connexion avec Steam</h3>
+    <p>Pour commander, réserver ou faire une demande, connectez-vous avec votre compte Steam. El Camino ne voit jamais votre mot de passe Steam.</p>
+    <a class="steambtn" id="steamBtn" href="/api/auth/steam"><svg width="22" height="22" aria-hidden="true"><use href="#ico-steam"/></svg>Se connecter avec Steam</a>
+    <p class="dlg__fine">Première visite ? Vous créerez ensuite votre profil : Nom RP, Prénom RP et Âge RP.</p>
+    <div class="dlg__dev" id="devBox" hidden>
+      <p><b>Mode test (local uniquement)</b></p>
+      <div class="dlg__devrow"><input class="field field--lt" id="devSteam" value="76561198000000001" aria-label="SteamID de test" inputmode="numeric"><a class="pill" id="devGo" href="#">Connexion test</a></div>
+    </div>
+  </div>
+</dialog>
+
+<!-- ============ CRÉATION D'UTILISATEUR (après Steam) ============ -->
+<dialog class="dlg" id="dlgProfile" aria-labelledby="dlgProfileT">
+  <button class="dlg__x" type="button" data-close aria-label="Fermer">×</button>
+  <div class="dlg__body">
+    <p class="eyebrow">Bienvenue chez El Camino</p>
+    <h3 id="dlgProfileT">Création d’utilisateur</h3>
+    <p>Votre compte Steam est connecté. Choisissez maintenant l’identité de votre personnage.</p>
+    <form id="profileForm" novalidate>
+      <div class="dlg__cols">
+        <label class="flab-lt"><span>Nom RP</span><input class="field field--lt" name="lastName" type="text" maxlength="24" autocomplete="off" placeholder="Ruiz"></label>
+        <label class="flab-lt"><span>Prénom RP</span><input class="field field--lt" name="firstName" type="text" maxlength="24" autocomplete="off" placeholder="Mateo"></label>
+      </div>
+      <label class="flab-lt"><span>Âge RP</span><input class="field field--lt" name="age" type="number" inputmode="numeric" min="18" max="99" placeholder="18 à 99"></label>
+      <p class="form__err form__err--lt" id="profileErr" role="alert"></p>
+      <button class="pill pill--lg pill--block" type="submit">Créer mon compte</button>
+    </form>
+  </div>
+</dialog>
+
+<!-- ============ OPTIONS DORITOS ============ -->
+<dialog class="dlg dlg--wide" id="dlgOpt" aria-labelledby="optT">
+  <button class="dlg__x" type="button" data-close aria-label="Fermer">×</button>
+  <form class="dlg__body" id="optForm" novalidate>
+    <p class="eyebrow">Tapas</p>
+    <h3 id="optT">Doritos</h3>
+    <p class="dlg__sub" id="optSub"></p>
+    <fieldset class="opt"><legend>Choisissez un goût</legend><div class="opt__grid" id="optFlavors"></div></fieldset>
+    <fieldset class="opt"><legend>Accompagnements <small id="optSidePrice"></small></legend><div class="opt__grid" id="optSides"></div></fieldset>
+    <p class="form__err form__err--lt" id="optErr" role="alert"></p>
+    <div class="opt__foot">
+      <div class="qty" role="group" aria-label="Quantité"><button type="button" id="optMinus" aria-label="Un de moins">−</button><output id="optQty" aria-live="polite">1</output><button type="button" id="optPlus" aria-label="Un de plus">+</button></div>
+      <button class="pill pill--lg" type="submit" id="optAdd">Ajouter</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- ============ CANDIDATURE ============ -->
+<dialog class="dlg dlg--wide" id="dlgApply" aria-labelledby="applyT">
+  <button class="dlg__x" type="button" data-close aria-label="Fermer">×</button>
+  <form class="dlg__body" id="applyForm" novalidate>
+    <p class="eyebrow">Recrutement</p>
+    <h3 id="applyT">Postuler</h3>
+    <p class="dlg__sub">Votre candidature arrive directement à l’équipe d’El Camino. Vous suivez la réponse dans « Mon compte ».</p>
+    <input type="hidden" name="job">
+    <label class="flab-lt"><span>Votre expérience</span><textarea class="field field--lt" name="experience" rows="3" maxlength="800" placeholder="Où avez-vous déjà travaillé ? Ce que vous savez faire…"></textarea></label>
+    <label class="flab-lt"><span>Pourquoi El Camino ?</span><textarea class="field field--lt" name="motivation" rows="3" maxlength="800" placeholder="Ce qui vous donne envie de rejoindre l’équipe…"></textarea></label>
+    <div class="dlg__cols">
+      <label class="flab-lt"><span>Disponibilités</span><input class="field field--lt" name="availability" type="text" maxlength="200" autocomplete="off" placeholder="Soirs et week-ends"></label>
+      <label class="flab-lt"><span>Pseudo Discord (facultatif)</span><input class="field field--lt" name="discord" type="text" maxlength="40" autocomplete="off" placeholder="pseudo"></label>
+    </div>
+    <p class="form__err form__err--lt" id="applyErr" role="alert"></p>
+    <button class="pill pill--lg pill--block" type="submit">Envoyer ma candidature</button>
+  </form>
+</dialog>
+
+<!-- ============ INSTALLER L'APPLI ============ -->
+<dialog class="dlg" id="dlgInstall" aria-labelledby="installT">
+  <button class="dlg__x" type="button" data-close aria-label="Fermer">×</button>
+  <div class="dlg__body">
+    <div class="dlg__ico"><img src="assets/icons/icon-192.png" alt="" width="64" height="64" style="border-radius:16px"></div>
+    <h3 id="installT">Installer El Camino</h3>
+    <p>Ajoutez le site à l’écran d’accueil de votre téléphone : il s’ouvre en plein écran, comme une vraie appli.</p>
+    <ol class="install__steps" id="installSteps"></ol>
+  </div>
+</dialog>
+
+<!-- ============ PANIER ============ -->
+<dialog class="drawer" id="drawCart" aria-labelledby="drawCartT">
+  <div class="drawer__in">
+    <header class="drawer__head"><h3 id="drawCartT">Mon panier</h3><button class="drawer__x" type="button" data-close aria-label="Fermer le panier">×</button></header>
+    <div class="drawer__scroll">
+      <ul class="cartlist" id="cartList"></ul>
+      <p class="cart__empty" id="cartEmpty">Votre panier est vide. Parcourez les tapas et cliquez sur « Ajouter ».</p>
+      <div id="cartOpts">
+        <fieldset class="seg"><legend>Comment ?</legend>
+          <label><input type="radio" name="cartMode" value="surplace" checked><span>Sur place</span></label>
+          <label><input type="radio" name="cartMode" value="emporter"><span>À emporter</span></label>
+        </fieldset>
+        <div class="promo" id="promoBox">
+          <label class="promo__lab" for="cartCode">Code promo ou bon cadeau</label>
+          <div class="promo__row"><input class="field field--lt" id="cartCode" type="text" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Votre code"><button class="pill pill--ghost" type="button" id="cartCodeBtn">Appliquer</button></div>
+          <p class="promo__msg" id="cartCodeMsg" role="status"></p>
+          <label class="reward" id="cartRewardRow" hidden><input type="checkbox" id="cartReward"><span><b>Utiliser mon plat offert</b><small id="cartRewardInfo"></small></span></label>
+        </div>
+        <label class="flab-lt"><span>Une note pour la cuisine (facultatif)</span><textarea class="field field--lt" id="cartNote" rows="2" maxlength="300" placeholder="Sans coriandre, bien cuit…"></textarea></label>
+      </div>
+    </div>
+    <footer class="drawer__foot">
+      <p class="form__err form__err--lt" id="cartErr" role="alert"></p>
+      <p class="cart__closed" id="cartClosed" hidden>Le restaurant est fermé pour le moment : les commandes en ligne reprendront à l’ouverture.</p>
+      <dl class="cart__sum" id="cartSum" hidden></dl>
+      <div class="cart__total"><span id="cartTotalLabel">Total</span><b id="cartTotal">0 $</b></div>
+      <button class="pill pill--lg pill--block" type="button" id="cartSend">Envoyer la commande</button>
+      <p class="drawer__fine">La commande est confirmée par l’équipe. Suivez-la dans « Mon compte ».</p>
+    </footer>
+  </div>
+</dialog>
+
+<!-- ============ MON COMPTE ============ -->
+<dialog class="drawer" id="drawAcct" aria-labelledby="drawAcctT">
+  <div class="drawer__in">
+    <header class="drawer__head"><h3 id="drawAcctT">Mon compte</h3><button class="drawer__x" type="button" data-close aria-label="Fermer">×</button></header>
+    <div class="drawer__scroll">
+      <div class="acct__card" id="acctCard"></div>
+      <div class="loyal" id="acctLoyal" hidden></div>
+      <a class="acct__admin" id="acctAdmin" href="/admin/" hidden>Ouvrir l’espace admin <i>›</i></a>
+      <h4 class="acct__h">Mes demandes</h4>
+      <ul class="reqlist" id="reqList"></ul>
+      <p class="cart__empty" id="reqEmpty" hidden>Aucune demande pour l’instant. Commandez, réservez une table ou demandez un événement : tout apparaîtra ici.</p>
+    </div>
+    <footer class="drawer__foot"><button class="pill pill--ghost pill--block" type="button" id="logoutBtn">Se déconnecter</button></footer>
+  </div>
+</dialog>
+
+<!-- ============ AGRANDIR (affiches, galerie) ============ -->
+<dialog class="lb" id="lb" aria-label="Aperçu">
+  <button class="lb__x" type="button" data-close aria-label="Fermer l’aperçu">×</button>
+  <div class="lb__stage" id="lbStage"></div>
+  <p class="lb__cap" id="lbCap"></p>
+</dialog>
+
+<script src="main.js" defer></script>
+<script src="shop.js" defer></script>
+</body>
+</html>

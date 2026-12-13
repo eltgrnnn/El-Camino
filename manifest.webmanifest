@@ -1,0 +1,23 @@
+{
+  "name": "El Camino — Bar à tapas mexicain",
+  "short_name": "El Camino",
+  "description": "Bar à tapas mexicain à Townsend, Tennessee : la carte, les réservations et la commande en ligne.",
+  "lang": "fr",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0612",
+  "theme_color": "#0b0612",
+  "categories": ["food", "restaurants"],
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "La carte", "url": "/#menu", "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Réserver une table", "url": "/#reserver", "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

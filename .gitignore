@@ -1,0 +1,7 @@
+# Données du site : ne jamais envoyer chez l'hébergeur (elles vivent sur son disque persistant)
+data/
+uploads/
+node_modules/
+*.log
+.env
+.env.*
